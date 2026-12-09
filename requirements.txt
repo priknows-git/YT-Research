@@ -1,0 +1,6 @@
+fastapi==0.115.6
+uvicorn==0.32.1
+langgraph==0.2.76
+yt-dlp==2025.10.14
+youtube-transcript-api==1.2.6
+urllib3==1.26.20
